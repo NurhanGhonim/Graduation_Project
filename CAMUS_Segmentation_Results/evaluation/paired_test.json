@@ -1,0 +1,6 @@
+{
+  "mean_dice_difference(yolo_unet - unet_only)": -0.0038586847820599305,
+  "images_where_yolo_unet_better": 83,
+  "images_where_unet_only_better": 117,
+  "wilcoxon_signed_rank_p": 0.010396427609121045
+}
